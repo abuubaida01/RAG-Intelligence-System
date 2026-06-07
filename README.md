@@ -1,6 +1,7 @@
 # RAG Q&A System with LangChain, OpenAI & Agents
 RAG Intelligence System is a production-ready document Q&A platform built on LangChain, OpenAI, and ChromaDB. Upload documents, ask precise questions grounded strictly in your content, and let a LLM pipeline (GPT-4o) handle the rest — with FIFO long-term memory, a summarisation agent with email delivery, and a clean single-page interface served by FastAPI.
 
+<img width="1251" height="732" alt="Screenshot 2026-06-07 at 12 21 18 PM" src="https://github.com/user-attachments/assets/80eaa901-ea0b-4704-a19c-60c163e509d4" />
 
 ## Project Structure
 ```
